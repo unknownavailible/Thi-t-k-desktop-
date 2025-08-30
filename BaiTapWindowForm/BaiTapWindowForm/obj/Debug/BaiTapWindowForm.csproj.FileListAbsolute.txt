@@ -1,0 +1,24 @@
+D:\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\bin\Debug\BaiTapWindowForm.exe.config
+D:\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\bin\Debug\BaiTapWindowForm.exe
+D:\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\bin\Debug\BaiTapWindowForm.pdb
+D:\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.csproj.AssemblyReference.cache
+D:\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.frmBai1.resources
+D:\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.frmChinh.resources
+D:\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.Properties.Resources.resources
+D:\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.csproj.GenerateResource.cache
+D:\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.csproj.CoreCompileInputs.cache
+D:\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.exe
+D:\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.pdb
+D:\nhập học lập trình homework\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\bin\Debug\BaiTapWindowForm.exe.config
+D:\nhập học lập trình homework\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\bin\Debug\BaiTapWindowForm.exe
+D:\nhập học lập trình homework\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\bin\Debug\BaiTapWindowForm.pdb
+D:\nhập học lập trình homework\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.csproj.AssemblyReference.cache
+D:\nhập học lập trình homework\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.frmBai1.resources
+D:\nhập học lập trình homework\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.frmBai2.resources
+D:\nhập học lập trình homework\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.frmChinh.resources
+D:\nhập học lập trình homework\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.Properties.Resources.resources
+D:\nhập học lập trình homework\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.csproj.GenerateResource.cache
+D:\nhập học lập trình homework\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.csproj.CoreCompileInputs.cache
+D:\nhập học lập trình homework\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.exe
+D:\nhập học lập trình homework\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.pdb
+D:\nhập học lập trình homework\2312748_HuynhThanh\BaiTapWindowForm\BaiTapWindowForm\obj\Debug\BaiTapWindowForm.frmBai3.resources

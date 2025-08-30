@@ -1,0 +1,14 @@
+D:\2312748_HuynhThanh\2312748_HuynhThanh\bin\Debug\2312748_HuynhThanh.exe.config
+D:\2312748_HuynhThanh\2312748_HuynhThanh\bin\Debug\2312748_HuynhThanh.exe
+D:\2312748_HuynhThanh\2312748_HuynhThanh\bin\Debug\2312748_HuynhThanh.pdb
+D:\2312748_HuynhThanh\2312748_HuynhThanh\obj\Debug\2312748_HuynhThanh.csproj.AssemblyReference.cache
+D:\2312748_HuynhThanh\2312748_HuynhThanh\obj\Debug\_2312748_HuynhThanh.frmBai1.resources
+D:\2312748_HuynhThanh\2312748_HuynhThanh\obj\Debug\_2312748_HuynhThanh.frmChinh.resources
+D:\2312748_HuynhThanh\2312748_HuynhThanh\obj\Debug\_2312748_HuynhThanh.Properties.Resources.resources
+D:\2312748_HuynhThanh\2312748_HuynhThanh\obj\Debug\2312748_HuynhThanh.csproj.GenerateResource.cache
+D:\2312748_HuynhThanh\2312748_HuynhThanh\obj\Debug\2312748_HuynhThanh.csproj.CoreCompileInputs.cache
+D:\2312748_HuynhThanh\2312748_HuynhThanh\obj\Debug\2312748_HuynhThanh.exe
+D:\2312748_HuynhThanh\2312748_HuynhThanh\obj\Debug\2312748_HuynhThanh.pdb
+D:\2312748_HuynhThanh\2312748_HuynhThanh\obj\Debug\_2312748_HuynhThanh.frmBai2.resources
+D:\2312748_HuynhThanh\2312748_HuynhThanh\obj\Debug\_2312748_HuynhThanh.frmBai3.resources
+D:\2312748_HuynhThanh\2312748_HuynhThanh\obj\Debug\_2312748_HuynhThanh.frmBai4.resources
